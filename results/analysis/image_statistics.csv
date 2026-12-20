@@ -1,0 +1,6 @@
+image_name,height,width,total_pixels,data_type,min_intensity,max_intensity,intensity_range,mean_intensity,median_intensity,standard_deviation,variance
+Original,544,960,522240,uint8,1,250,249,155.9154,164.0000,42.8318,1834.5601
+Gaussian Noise,544,960,522240,uint8,0,255,255,155.9899,163.0000,46.9268,2202.1262
+Salt and Pepper Noise,544,960,522240,uint8,0,255,255,154.5429,164.0000,50.8462,2585.3319
+Uneven Illumination,544,960,522240,uint8,0,162,162,101.1058,112.0000,27.7670,771.0042
+Gaussian Blur,544,960,522240,uint8,61,210,149,155.9139,155.0000,30.0024,900.1464

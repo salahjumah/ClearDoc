@@ -1,0 +1,100 @@
+{
+  "gaussian_noise": [
+    {
+      "name": "gaussian",
+      "params": {
+        "kernel_size": 5,
+        "sigma": 1.0
+      }
+    }
+  ],
+  "salt_pepper": [
+    {
+      "name": "median",
+      "params": {
+        "kernel_size": 3
+      }
+    }
+  ],
+  "gaussian_blur": [
+    {
+      "name": "laplacian",
+      "params": {
+        "alpha": 0.5,
+        "connectivity": 8
+      }
+    }
+  ],
+  "uneven_illumination": [
+    {
+      "name": "gamma",
+      "params": {
+        "gamma": 0.5
+      }
+    }
+  ],
+  "low_light": [
+    {
+      "name": "stretch",
+      "params": {
+        "output_min": 0,
+        "output_max": 255
+      }
+    }
+  ],
+  "low_contrast": [
+    {
+      "name": "stretch",
+      "params": {
+        "output_min": 0,
+        "output_max": 255
+      }
+    }
+  ],
+  "noisy_low_light": [
+    {
+      "name": "gamma",
+      "params": {
+        "gamma": 0.5
+      }
+    },
+    {
+      "name": "gaussian",
+      "params": {
+        "kernel_size": 3,
+        "sigma": 1.0
+      }
+    }
+  ],
+  "noisy_low_contrast": [
+    {
+      "name": "median",
+      "params": {
+        "kernel_size": 3
+      }
+    },
+    {
+      "name": "stretch",
+      "params": {
+        "output_min": 0,
+        "output_max": 255
+      }
+    },
+    {
+      "name": "laplacian",
+      "params": {
+        "alpha": 0.25,
+        "connectivity": 4
+      }
+    }
+  ],
+  "noisy_blur": [
+    {
+      "name": "gaussian",
+      "params": {
+        "kernel_size": 5,
+        "sigma": 1.0
+      }
+    }
+  ]
+}

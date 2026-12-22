@@ -1,0 +1,3 @@
+noise_type,filter,kernel_size,MSE,PSNR_dB,SSIM,edge_preservation
+gaussian_noise,Gaussian,3,267.13949334,24.13129354,0.71315691,0.84641027
+salt_pepper,Median,3,210.79788858,25.57750331,0.92857227,0.86624772

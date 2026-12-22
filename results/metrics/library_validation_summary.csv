@@ -1,0 +1,5 @@
+metric,mean_absolute_difference,maximum_absolute_difference,minimum_absolute_difference,tolerance,passed_cases,total_cases,all_passed
+MSE,0.0,0.0,0.0,1e-08,180,180,True
+PSNR,0.0,0.0,0.0,1e-08,180,180,True
+SSIM,1.204252746905215e-14,1.0202949596305189e-13,5.551115123125783e-17,1e-08,180,180,True
+entropy,7.944262531762232e-16,3.552713678800501e-15,0.0,1e-08,180,180,True

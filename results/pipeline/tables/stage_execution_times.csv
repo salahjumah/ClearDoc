@@ -1,0 +1,661 @@
+image,degradation,method,step,operation,execution_time_ms
+001_001.jpg,gaussian_noise,Spatial Gaussian,1,gaussian,65.87849999777973
+001_001.jpg,gaussian_noise,Spatial Median,1,median,52.772399969398975
+001_001.jpg,gaussian_noise,Frequency Gaussian,1,frequency_low,69.88869997439906
+001_001.jpg,gaussian_noise,Hybrid,1,median,54.73929998697713
+001_001.jpg,gaussian_noise,Hybrid,2,frequency_sharpen,81.5617999760434
+001_001.jpg,salt_pepper,Spatial Median,1,median,55.41009997250512
+001_001.jpg,salt_pepper,Spatial Gaussian,1,gaussian,57.64489999273792
+001_001.jpg,salt_pepper,Frequency Gaussian,1,frequency_low,82.2195999789983
+001_001.jpg,salt_pepper,Hybrid,1,median,55.63069996424019
+001_001.jpg,salt_pepper,Hybrid,2,frequency_sharpen,85.17889998620376
+001_001.jpg,gaussian_blur,Spatial Sharpening,1,laplacian,41.36059997836128
+001_001.jpg,gaussian_blur,Frequency Sharpening,1,frequency_sharpen,76.75579999340698
+001_001.jpg,gaussian_blur,Hybrid,1,median,43.874200026039034
+001_001.jpg,gaussian_blur,Hybrid,2,frequency_sharpen,84.35219997772947
+001_001.jpg,uneven_illumination,Gamma Correction,1,gamma,18.377000000327826
+001_001.jpg,uneven_illumination,Contrast Stretching,1,stretch,30.462099995929748
+001_001.jpg,uneven_illumination,Histogram Equalization,1,equalize,128.80649999715388
+001_001.jpg,uneven_illumination,Document Enhancement,1,median,56.855799979530275
+001_001.jpg,uneven_illumination,Document Enhancement,2,stretch,32.772200007457286
+001_001.jpg,uneven_illumination,Document Enhancement,3,laplacian,27.613200014457107
+001_001.jpg,low_light,Gamma Correction,1,gamma,31.00560000166297
+001_001.jpg,low_light,Contrast Stretching,1,stretch,27.410500042606145
+001_001.jpg,low_light,Histogram Equalization,1,equalize,129.1942000389099
+001_001.jpg,low_light,Log Transformation,1,log,23.299200052861124
+001_001.jpg,low_contrast,Contrast Stretching,1,stretch,20.89499996509403
+001_001.jpg,low_contrast,Histogram Equalization,1,equalize,113.74560004333034
+001_001.jpg,low_contrast,Gamma Correction,1,gamma,21.34530001785606
+001_001.jpg,low_contrast,Document Enhancement,1,median,39.11180002614856
+001_001.jpg,low_contrast,Document Enhancement,2,stretch,21.81960002053529
+001_001.jpg,low_contrast,Document Enhancement,3,laplacian,28.9727000053972
+001_001.jpg,noisy_low_light,Gaussian Only,1,gaussian,53.864300018176436
+001_001.jpg,noisy_low_light,Gamma Only,1,gamma,21.604000008665025
+001_001.jpg,noisy_low_light,Gaussian then Gamma,1,gaussian,28.979199996683747
+001_001.jpg,noisy_low_light,Gaussian then Gamma,2,gamma,20.95149998785928
+001_001.jpg,noisy_low_light,Gamma then Gaussian,1,gamma,23.380799975711852
+001_001.jpg,noisy_low_light,Gamma then Gaussian,2,gaussian,33.095399965532124
+001_001.jpg,noisy_low_light,Frequency then Gamma,1,frequency_low,66.10619998537004
+001_001.jpg,noisy_low_light,Frequency then Gamma,2,gamma,20.868099993094802
+001_001.jpg,noisy_low_contrast,Median Only,1,median,40.33359995810315
+001_001.jpg,noisy_low_contrast,Stretch Only,1,stretch,20.893300010357052
+001_001.jpg,noisy_low_contrast,Median then Stretch,1,median,39.998099964577705
+001_001.jpg,noisy_low_contrast,Median then Stretch,2,stretch,19.89930000854656
+001_001.jpg,noisy_low_contrast,Stretch then Median,1,stretch,23.033800011035055
+001_001.jpg,noisy_low_contrast,Stretch then Median,2,median,44.51380000682548
+001_001.jpg,noisy_low_contrast,Document Enhancement,1,median,39.14860001532361
+001_001.jpg,noisy_low_contrast,Document Enhancement,2,stretch,20.896799978800118
+001_001.jpg,noisy_low_contrast,Document Enhancement,3,laplacian,27.6806999463588
+001_001.jpg,noisy_blur,Gaussian Only,1,gaussian,51.90620000939816
+001_001.jpg,noisy_blur,Sharpening Only,1,laplacian,34.92399997776374
+001_001.jpg,noisy_blur,Gaussian then Sharpen,1,gaussian,29.46009999141097
+001_001.jpg,noisy_blur,Gaussian then Sharpen,2,laplacian,29.01850000489503
+001_001.jpg,noisy_blur,Sharpen then Gaussian,1,laplacian,31.67960001155734
+001_001.jpg,noisy_blur,Sharpen then Gaussian,2,gaussian,33.49070000695065
+001_001.jpg,noisy_blur,Hybrid,1,median,52.945700008422136
+001_001.jpg,noisy_blur,Hybrid,2,frequency_sharpen,69.65280004078522
+003_001.jpg,gaussian_noise,Spatial Gaussian,1,gaussian,53.2233000267297
+003_001.jpg,gaussian_noise,Spatial Median,1,median,54.80039998656139
+003_001.jpg,gaussian_noise,Frequency Gaussian,1,frequency_low,82.09049998549744
+003_001.jpg,gaussian_noise,Hybrid,1,median,52.07259999588132
+003_001.jpg,gaussian_noise,Hybrid,2,frequency_sharpen,74.09979996737093
+003_001.jpg,salt_pepper,Spatial Median,1,median,41.727199975866824
+003_001.jpg,salt_pepper,Spatial Gaussian,1,gaussian,57.87260003853589
+003_001.jpg,salt_pepper,Frequency Gaussian,1,frequency_low,69.59190004272386
+003_001.jpg,salt_pepper,Hybrid,1,median,43.101799965370446
+003_001.jpg,salt_pepper,Hybrid,2,frequency_sharpen,70.09740005014464
+003_001.jpg,gaussian_blur,Spatial Sharpening,1,laplacian,35.28579999692738
+003_001.jpg,gaussian_blur,Frequency Sharpening,1,frequency_sharpen,64.97579999268055
+003_001.jpg,gaussian_blur,Hybrid,1,median,31.736699980683625
+003_001.jpg,gaussian_blur,Hybrid,2,frequency_sharpen,69.27440001163632
+003_001.jpg,uneven_illumination,Gamma Correction,1,gamma,19.483700045384467
+003_001.jpg,uneven_illumination,Contrast Stretching,1,stretch,18.812299997080117
+003_001.jpg,uneven_illumination,Histogram Equalization,1,equalize,117.39540001144633
+003_001.jpg,uneven_illumination,Document Enhancement,1,median,40.64959997776896
+003_001.jpg,uneven_illumination,Document Enhancement,2,stretch,18.85179994860664
+003_001.jpg,uneven_illumination,Document Enhancement,3,laplacian,23.609599971678108
+003_001.jpg,low_light,Gamma Correction,1,gamma,18.375299987383187
+003_001.jpg,low_light,Contrast Stretching,1,stretch,18.91550002619624
+003_001.jpg,low_light,Histogram Equalization,1,equalize,110.27549998834729
+003_001.jpg,low_light,Log Transformation,1,log,21.013099991250783
+003_001.jpg,low_contrast,Contrast Stretching,1,stretch,18.139799998607486
+003_001.jpg,low_contrast,Histogram Equalization,1,equalize,109.4736999948509
+003_001.jpg,low_contrast,Gamma Correction,1,gamma,18.231800000648946
+003_001.jpg,low_contrast,Document Enhancement,1,median,37.63710003113374
+003_001.jpg,low_contrast,Document Enhancement,2,stretch,19.615700002759695
+003_001.jpg,low_contrast,Document Enhancement,3,laplacian,21.332900039851665
+003_001.jpg,noisy_low_light,Gaussian Only,1,gaussian,57.73639999097213
+003_001.jpg,noisy_low_light,Gamma Only,1,gamma,22.02540001599118
+003_001.jpg,noisy_low_light,Gaussian then Gamma,1,gaussian,30.779600027017295
+003_001.jpg,noisy_low_light,Gaussian then Gamma,2,gamma,22.385300020687282
+003_001.jpg,noisy_low_light,Gamma then Gaussian,1,gamma,24.654400011058897
+003_001.jpg,noisy_low_light,Gamma then Gaussian,2,gaussian,35.525100014638156
+003_001.jpg,noisy_low_light,Frequency then Gamma,1,frequency_low,66.44530000630766
+003_001.jpg,noisy_low_light,Frequency then Gamma,2,gamma,21.467500017024577
+003_001.jpg,noisy_low_contrast,Median Only,1,median,44.97139999875799
+003_001.jpg,noisy_low_contrast,Stretch Only,1,stretch,20.30670002568513
+003_001.jpg,noisy_low_contrast,Median then Stretch,1,median,43.59289997955784
+003_001.jpg,noisy_low_contrast,Median then Stretch,2,stretch,20.58840001700446
+003_001.jpg,noisy_low_contrast,Stretch then Median,1,stretch,22.762399981729686
+003_001.jpg,noisy_low_contrast,Stretch then Median,2,median,39.55470002256334
+003_001.jpg,noisy_low_contrast,Document Enhancement,1,median,44.2938000196591
+003_001.jpg,noisy_low_contrast,Document Enhancement,2,stretch,22.086800017859787
+003_001.jpg,noisy_low_contrast,Document Enhancement,3,laplacian,28.96959998179227
+003_001.jpg,noisy_blur,Gaussian Only,1,gaussian,63.836999994236976
+003_001.jpg,noisy_blur,Sharpening Only,1,laplacian,35.06519994698465
+003_001.jpg,noisy_blur,Gaussian then Sharpen,1,gaussian,32.575500023085624
+003_001.jpg,noisy_blur,Gaussian then Sharpen,2,laplacian,29.179900011513382
+003_001.jpg,noisy_blur,Sharpen then Gaussian,1,laplacian,31.41910000704229
+003_001.jpg,noisy_blur,Sharpen then Gaussian,2,gaussian,33.94749999279156
+003_001.jpg,noisy_blur,Hybrid,1,median,56.276699993759394
+003_001.jpg,noisy_blur,Hybrid,2,frequency_sharpen,74.8100999626331
+005_004.jpg,gaussian_noise,Spatial Gaussian,1,gaussian,52.32030001934618
+005_004.jpg,gaussian_noise,Spatial Median,1,median,52.66079999273643
+005_004.jpg,gaussian_noise,Frequency Gaussian,1,frequency_low,77.0450999843888
+005_004.jpg,gaussian_noise,Hybrid,1,median,52.5834999862127
+005_004.jpg,gaussian_noise,Hybrid,2,frequency_sharpen,73.65420000860468
+005_004.jpg,salt_pepper,Spatial Median,1,median,39.03609997360036
+005_004.jpg,salt_pepper,Spatial Gaussian,1,gaussian,57.599799998570234
+005_004.jpg,salt_pepper,Frequency Gaussian,1,frequency_low,66.84479996329173
+005_004.jpg,salt_pepper,Hybrid,1,median,40.84470000816509
+005_004.jpg,salt_pepper,Hybrid,2,frequency_sharpen,76.95610000519082
+005_004.jpg,gaussian_blur,Spatial Sharpening,1,laplacian,34.119100018870085
+005_004.jpg,gaussian_blur,Frequency Sharpening,1,frequency_sharpen,74.39349999185652
+005_004.jpg,gaussian_blur,Hybrid,1,median,30.663700017612427
+005_004.jpg,gaussian_blur,Hybrid,2,frequency_sharpen,72.04070000443608
+005_004.jpg,uneven_illumination,Gamma Correction,1,gamma,20.107299962546676
+005_004.jpg,uneven_illumination,Contrast Stretching,1,stretch,20.6194999627769
+005_004.jpg,uneven_illumination,Histogram Equalization,1,equalize,108.87390002608299
+005_004.jpg,uneven_illumination,Document Enhancement,1,median,38.85630000149831
+005_004.jpg,uneven_illumination,Document Enhancement,2,stretch,23.558499990031123
+005_004.jpg,uneven_illumination,Document Enhancement,3,laplacian,33.02589996019378
+005_004.jpg,low_light,Gamma Correction,1,gamma,20.91559994732961
+005_004.jpg,low_light,Contrast Stretching,1,stretch,21.329700015485287
+005_004.jpg,low_light,Histogram Equalization,1,equalize,119.86940004862845
+005_004.jpg,low_light,Log Transformation,1,log,21.70530002331361
+005_004.jpg,low_contrast,Contrast Stretching,1,stretch,20.616900001186877
+005_004.jpg,low_contrast,Histogram Equalization,1,equalize,109.6358000067994
+005_004.jpg,low_contrast,Gamma Correction,1,gamma,21.921300038229674
+005_004.jpg,low_contrast,Document Enhancement,1,median,44.12939999019727
+005_004.jpg,low_contrast,Document Enhancement,2,stretch,24.555500014685094
+005_004.jpg,low_contrast,Document Enhancement,3,laplacian,32.66090003307909
+005_004.jpg,noisy_low_light,Gaussian Only,1,gaussian,58.017499977722764
+005_004.jpg,noisy_low_light,Gamma Only,1,gamma,20.396500010974705
+005_004.jpg,noisy_low_light,Gaussian then Gamma,1,gaussian,29.289199970662594
+005_004.jpg,noisy_low_light,Gaussian then Gamma,2,gamma,21.291199955157936
+005_004.jpg,noisy_low_light,Gamma then Gaussian,1,gamma,19.279500003904104
+005_004.jpg,noisy_low_light,Gamma then Gaussian,2,gaussian,29.930799966678023
+005_004.jpg,noisy_low_light,Frequency then Gamma,1,frequency_low,65.18660002620891
+005_004.jpg,noisy_low_light,Frequency then Gamma,2,gamma,19.744999997783452
+005_004.jpg,noisy_low_contrast,Median Only,1,median,34.402099961880594
+005_004.jpg,noisy_low_contrast,Stretch Only,1,stretch,20.845399994868785
+005_004.jpg,noisy_low_contrast,Median then Stretch,1,median,35.31130001647398
+005_004.jpg,noisy_low_contrast,Median then Stretch,2,stretch,20.949300029315054
+005_004.jpg,noisy_low_contrast,Stretch then Median,1,stretch,20.01330000348389
+005_004.jpg,noisy_low_contrast,Stretch then Median,2,median,35.529599990695715
+005_004.jpg,noisy_low_contrast,Document Enhancement,1,median,35.41620000032708
+005_004.jpg,noisy_low_contrast,Document Enhancement,2,stretch,19.245699979364872
+005_004.jpg,noisy_low_contrast,Document Enhancement,3,laplacian,27.875900035724044
+005_004.jpg,noisy_blur,Gaussian Only,1,gaussian,58.282800018787384
+005_004.jpg,noisy_blur,Sharpening Only,1,laplacian,34.550399985164404
+005_004.jpg,noisy_blur,Gaussian then Sharpen,1,gaussian,33.202099963091314
+005_004.jpg,noisy_blur,Gaussian then Sharpen,2,laplacian,28.417600027751178
+005_004.jpg,noisy_blur,Sharpen then Gaussian,1,laplacian,28.951800020877272
+005_004.jpg,noisy_blur,Sharpen then Gaussian,2,gaussian,34.829999960493296
+005_004.jpg,noisy_blur,Hybrid,1,median,55.049799964763224
+005_004.jpg,noisy_blur,Hybrid,2,frequency_sharpen,76.6293999622576
+006_004.jpg,gaussian_noise,Spatial Gaussian,1,gaussian,53.89230005675927
+006_004.jpg,gaussian_noise,Spatial Median,1,median,51.97809997480363
+006_004.jpg,gaussian_noise,Frequency Gaussian,1,frequency_low,66.02150003891438
+006_004.jpg,gaussian_noise,Hybrid,1,median,52.86779999732971
+006_004.jpg,gaussian_noise,Hybrid,2,frequency_sharpen,71.85419998131692
+006_004.jpg,salt_pepper,Spatial Median,1,median,38.57679996872321
+006_004.jpg,salt_pepper,Spatial Gaussian,1,gaussian,52.434800018090755
+006_004.jpg,salt_pepper,Frequency Gaussian,1,frequency_low,68.38989997049794
+006_004.jpg,salt_pepper,Hybrid,1,median,38.121099991258234
+006_004.jpg,salt_pepper,Hybrid,2,frequency_sharpen,74.5763000450097
+006_004.jpg,gaussian_blur,Spatial Sharpening,1,laplacian,35.14049999648705
+006_004.jpg,gaussian_blur,Frequency Sharpening,1,frequency_sharpen,71.24680001288652
+006_004.jpg,gaussian_blur,Hybrid,1,median,30.48700001090765
+006_004.jpg,gaussian_blur,Hybrid,2,frequency_sharpen,72.36809999449179
+006_004.jpg,uneven_illumination,Gamma Correction,1,gamma,20.735800033435225
+006_004.jpg,uneven_illumination,Contrast Stretching,1,stretch,23.979200050234795
+006_004.jpg,uneven_illumination,Histogram Equalization,1,equalize,115.23549997946247
+006_004.jpg,uneven_illumination,Document Enhancement,1,median,35.78390000620857
+006_004.jpg,uneven_illumination,Document Enhancement,2,stretch,21.218499983660877
+006_004.jpg,uneven_illumination,Document Enhancement,3,laplacian,29.549899976700544
+006_004.jpg,low_light,Gamma Correction,1,gamma,19.281199958641082
+006_004.jpg,low_light,Contrast Stretching,1,stretch,20.446899987291545
+006_004.jpg,low_light,Histogram Equalization,1,equalize,115.5674000037834
+006_004.jpg,low_light,Log Transformation,1,log,21.00889995926991
+006_004.jpg,low_contrast,Contrast Stretching,1,stretch,20.06949996575713
+006_004.jpg,low_contrast,Histogram Equalization,1,equalize,109.64270000113174
+006_004.jpg,low_contrast,Gamma Correction,1,gamma,20.92779998201877
+006_004.jpg,low_contrast,Document Enhancement,1,median,34.386000013910234
+006_004.jpg,low_contrast,Document Enhancement,2,stretch,20.82229999359697
+006_004.jpg,low_contrast,Document Enhancement,3,laplacian,28.366600046865642
+006_004.jpg,noisy_low_light,Gaussian Only,1,gaussian,56.608299957588315
+006_004.jpg,noisy_low_light,Gamma Only,1,gamma,20.738799998071045
+006_004.jpg,noisy_low_light,Gaussian then Gamma,1,gaussian,30.95049998955801
+006_004.jpg,noisy_low_light,Gaussian then Gamma,2,gamma,20.147099974565208
+006_004.jpg,noisy_low_light,Gamma then Gaussian,1,gamma,21.416300034616143
+006_004.jpg,noisy_low_light,Gamma then Gaussian,2,gaussian,29.917400039266795
+006_004.jpg,noisy_low_light,Frequency then Gamma,1,frequency_low,65.14039996545762
+006_004.jpg,noisy_low_light,Frequency then Gamma,2,gamma,19.932400027755648
+006_004.jpg,noisy_low_contrast,Median Only,1,median,35.79160000663251
+006_004.jpg,noisy_low_contrast,Stretch Only,1,stretch,20.707999996375293
+006_004.jpg,noisy_low_contrast,Median then Stretch,1,median,35.50800000084564
+006_004.jpg,noisy_low_contrast,Median then Stretch,2,stretch,21.543400012888014
+006_004.jpg,noisy_low_contrast,Stretch then Median,1,stretch,21.856000006664544
+006_004.jpg,noisy_low_contrast,Stretch then Median,2,median,37.15359995840117
+006_004.jpg,noisy_low_contrast,Document Enhancement,1,median,34.56689999438822
+006_004.jpg,noisy_low_contrast,Document Enhancement,2,stretch,21.583000023383647
+006_004.jpg,noisy_low_contrast,Document Enhancement,3,laplacian,27.699399972334504
+006_004.jpg,noisy_blur,Gaussian Only,1,gaussian,54.971100005786866
+006_004.jpg,noisy_blur,Sharpening Only,1,laplacian,35.365000017918646
+006_004.jpg,noisy_blur,Gaussian then Sharpen,1,gaussian,30.46469995751977
+006_004.jpg,noisy_blur,Gaussian then Sharpen,2,laplacian,27.90149999782443
+006_004.jpg,noisy_blur,Sharpen then Gaussian,1,laplacian,28.11770001426339
+006_004.jpg,noisy_blur,Sharpen then Gaussian,2,gaussian,29.21460004290566
+006_004.jpg,noisy_blur,Hybrid,1,median,51.97809997480363
+006_004.jpg,noisy_blur,Hybrid,2,frequency_sharpen,73.37360002566129
+008_001.jpg,gaussian_noise,Spatial Gaussian,1,gaussian,52.519300021231174
+008_001.jpg,gaussian_noise,Spatial Median,1,median,53.55569999665022
+008_001.jpg,gaussian_noise,Frequency Gaussian,1,frequency_low,66.64139998611063
+008_001.jpg,gaussian_noise,Hybrid,1,median,53.17660002037883
+008_001.jpg,gaussian_noise,Hybrid,2,frequency_sharpen,74.35469998745248
+008_001.jpg,salt_pepper,Spatial Median,1,median,38.55439997278154
+008_001.jpg,salt_pepper,Spatial Gaussian,1,gaussian,52.34649998601526
+008_001.jpg,salt_pepper,Frequency Gaussian,1,frequency_low,67.74359999690205
+008_001.jpg,salt_pepper,Hybrid,1,median,38.23390003526583
+008_001.jpg,salt_pepper,Hybrid,2,frequency_sharpen,73.95819999510422
+008_001.jpg,gaussian_blur,Spatial Sharpening,1,laplacian,33.26940000988543
+008_001.jpg,gaussian_blur,Frequency Sharpening,1,frequency_sharpen,69.70910000381991
+008_001.jpg,gaussian_blur,Hybrid,1,median,30.106600024737418
+008_001.jpg,gaussian_blur,Hybrid,2,frequency_sharpen,70.65940002212301
+008_001.jpg,uneven_illumination,Gamma Correction,1,gamma,21.05639997171238
+008_001.jpg,uneven_illumination,Contrast Stretching,1,stretch,20.460199972148985
+008_001.jpg,uneven_illumination,Histogram Equalization,1,equalize,109.24329998670146
+008_001.jpg,uneven_illumination,Document Enhancement,1,median,37.8832999849692
+008_001.jpg,uneven_illumination,Document Enhancement,2,stretch,22.283900005277246
+008_001.jpg,uneven_illumination,Document Enhancement,3,laplacian,31.07069997349754
+008_001.jpg,low_light,Gamma Correction,1,gamma,22.381499991752207
+008_001.jpg,low_light,Contrast Stretching,1,stretch,21.935500029940158
+008_001.jpg,low_light,Histogram Equalization,1,equalize,128.89980000909418
+008_001.jpg,low_light,Log Transformation,1,log,20.241099991835654
+008_001.jpg,low_contrast,Contrast Stretching,1,stretch,20.457700011320412
+008_001.jpg,low_contrast,Histogram Equalization,1,equalize,127.004100009799
+008_001.jpg,low_contrast,Gamma Correction,1,gamma,19.666499982122332
+008_001.jpg,low_contrast,Document Enhancement,1,median,33.68439996847883
+008_001.jpg,low_contrast,Document Enhancement,2,stretch,20.220499951392412
+008_001.jpg,low_contrast,Document Enhancement,3,laplacian,28.61729997675866
+008_001.jpg,noisy_low_light,Gaussian Only,1,gaussian,61.86479999450967
+008_001.jpg,noisy_low_light,Gamma Only,1,gamma,21.439799980726093
+008_001.jpg,noisy_low_light,Gaussian then Gamma,1,gaussian,29.111100011505187
+008_001.jpg,noisy_low_light,Gaussian then Gamma,2,gamma,20.74990002438426
+008_001.jpg,noisy_low_light,Gamma then Gaussian,1,gamma,22.022099990863353
+008_001.jpg,noisy_low_light,Gamma then Gaussian,2,gaussian,30.499899992719293
+008_001.jpg,noisy_low_light,Frequency then Gamma,1,frequency_low,65.82999997772276
+008_001.jpg,noisy_low_light,Frequency then Gamma,2,gamma,20.498699974268675
+008_001.jpg,noisy_low_contrast,Median Only,1,median,35.45169997960329
+008_001.jpg,noisy_low_contrast,Stretch Only,1,stretch,20.5646000104025
+008_001.jpg,noisy_low_contrast,Median then Stretch,1,median,35.30069999396801
+008_001.jpg,noisy_low_contrast,Median then Stretch,2,stretch,21.172800043132156
+008_001.jpg,noisy_low_contrast,Stretch then Median,1,stretch,20.30530001502484
+008_001.jpg,noisy_low_contrast,Stretch then Median,2,median,34.55959999701008
+008_001.jpg,noisy_low_contrast,Document Enhancement,1,median,35.51349998451769
+008_001.jpg,noisy_low_contrast,Document Enhancement,2,stretch,21.13379997899756
+008_001.jpg,noisy_low_contrast,Document Enhancement,3,laplacian,29.223700053989887
+008_001.jpg,noisy_blur,Gaussian Only,1,gaussian,56.94099998800084
+008_001.jpg,noisy_blur,Sharpening Only,1,laplacian,34.45029997965321
+008_001.jpg,noisy_blur,Gaussian then Sharpen,1,gaussian,36.06999997282401
+008_001.jpg,noisy_blur,Gaussian then Sharpen,2,laplacian,38.088099972810596
+008_001.jpg,noisy_blur,Sharpen then Gaussian,1,laplacian,32.18029998242855
+008_001.jpg,noisy_blur,Sharpen then Gaussian,2,gaussian,37.329699960537255
+008_001.jpg,noisy_blur,Hybrid,1,median,56.87119998037815
+008_001.jpg,noisy_blur,Hybrid,2,frequency_sharpen,85.53280000342056
+011_003.jpg,gaussian_noise,Spatial Gaussian,1,gaussian,62.82200000714511
+011_003.jpg,gaussian_noise,Spatial Median,1,median,52.69620002945885
+011_003.jpg,gaussian_noise,Frequency Gaussian,1,frequency_low,69.16400004411116
+011_003.jpg,gaussian_noise,Hybrid,1,median,52.840800024569035
+011_003.jpg,gaussian_noise,Hybrid,2,frequency_sharpen,74.34779999312013
+011_003.jpg,salt_pepper,Spatial Median,1,median,39.18269998393953
+011_003.jpg,salt_pepper,Spatial Gaussian,1,gaussian,52.57890000939369
+011_003.jpg,salt_pepper,Frequency Gaussian,1,frequency_low,74.19049995951355
+011_003.jpg,salt_pepper,Hybrid,1,median,42.50439995666966
+011_003.jpg,salt_pepper,Hybrid,2,frequency_sharpen,76.68810000177473
+011_003.jpg,gaussian_blur,Spatial Sharpening,1,laplacian,36.93340002791956
+011_003.jpg,gaussian_blur,Frequency Sharpening,1,frequency_sharpen,78.53769999928772
+011_003.jpg,gaussian_blur,Hybrid,1,median,30.091999971773475
+011_003.jpg,gaussian_blur,Hybrid,2,frequency_sharpen,81.20089996373281
+011_003.jpg,uneven_illumination,Gamma Correction,1,gamma,21.09960000962019
+011_003.jpg,uneven_illumination,Contrast Stretching,1,stretch,21.961099992040545
+011_003.jpg,uneven_illumination,Histogram Equalization,1,equalize,109.77520002052188
+011_003.jpg,uneven_illumination,Document Enhancement,1,median,38.51880005095154
+011_003.jpg,uneven_illumination,Document Enhancement,2,stretch,20.622899988666177
+011_003.jpg,uneven_illumination,Document Enhancement,3,laplacian,27.665100002195686
+011_003.jpg,low_light,Gamma Correction,1,gamma,21.338800026569515
+011_003.jpg,low_light,Contrast Stretching,1,stretch,21.782900032121688
+011_003.jpg,low_light,Histogram Equalization,1,equalize,117.29570000898093
+011_003.jpg,low_light,Log Transformation,1,log,20.885200006887317
+011_003.jpg,low_contrast,Contrast Stretching,1,stretch,21.27279998967424
+011_003.jpg,low_contrast,Histogram Equalization,1,equalize,109.3381000100635
+011_003.jpg,low_contrast,Gamma Correction,1,gamma,23.60220003174618
+011_003.jpg,low_contrast,Document Enhancement,1,median,33.211000030860305
+011_003.jpg,low_contrast,Document Enhancement,2,stretch,20.561199984513223
+011_003.jpg,low_contrast,Document Enhancement,3,laplacian,27.558500005397946
+011_003.jpg,noisy_low_light,Gaussian Only,1,gaussian,53.853899997193366
+011_003.jpg,noisy_low_light,Gamma Only,1,gamma,20.63849999103695
+011_003.jpg,noisy_low_light,Gaussian then Gamma,1,gaussian,29.485800012480468
+011_003.jpg,noisy_low_light,Gaussian then Gamma,2,gamma,21.340199979022145
+011_003.jpg,noisy_low_light,Gamma then Gaussian,1,gamma,21.70689997728914
+011_003.jpg,noisy_low_light,Gamma then Gaussian,2,gaussian,31.661200046073645
+011_003.jpg,noisy_low_light,Frequency then Gamma,1,frequency_low,68.19510000059381
+011_003.jpg,noisy_low_light,Frequency then Gamma,2,gamma,21.006499999202788
+011_003.jpg,noisy_low_contrast,Median Only,1,median,35.95879999920726
+011_003.jpg,noisy_low_contrast,Stretch Only,1,stretch,20.864799967966974
+011_003.jpg,noisy_low_contrast,Median then Stretch,1,median,35.168000031262636
+011_003.jpg,noisy_low_contrast,Median then Stretch,2,stretch,20.982099988032132
+011_003.jpg,noisy_low_contrast,Stretch then Median,1,stretch,20.57950000744313
+011_003.jpg,noisy_low_contrast,Stretch then Median,2,median,35.062999988440424
+011_003.jpg,noisy_low_contrast,Document Enhancement,1,median,35.014200024306774
+011_003.jpg,noisy_low_contrast,Document Enhancement,2,stretch,20.853099995292723
+011_003.jpg,noisy_low_contrast,Document Enhancement,3,laplacian,27.745700033847243
+011_003.jpg,noisy_blur,Gaussian Only,1,gaussian,57.350600021891296
+011_003.jpg,noisy_blur,Sharpening Only,1,laplacian,35.588999977335334
+011_003.jpg,noisy_blur,Gaussian then Sharpen,1,gaussian,29.352699988521636
+011_003.jpg,noisy_blur,Gaussian then Sharpen,2,laplacian,27.418199984822422
+011_003.jpg,noisy_blur,Sharpen then Gaussian,1,laplacian,27.657800004817545
+011_003.jpg,noisy_blur,Sharpen then Gaussian,2,gaussian,29.517700022552162
+011_003.jpg,noisy_blur,Hybrid,1,median,52.95000004116446
+011_003.jpg,noisy_blur,Hybrid,2,frequency_sharpen,74.2100000497885
+015_001.jpg,gaussian_noise,Spatial Gaussian,1,gaussian,52.671799960080534
+015_001.jpg,gaussian_noise,Spatial Median,1,median,58.09210002189502
+015_001.jpg,gaussian_noise,Frequency Gaussian,1,frequency_low,67.59000004967675
+015_001.jpg,gaussian_noise,Hybrid,1,median,52.67669999739155
+015_001.jpg,gaussian_noise,Hybrid,2,frequency_sharpen,73.53469997178763
+015_001.jpg,salt_pepper,Spatial Median,1,median,42.12649998953566
+015_001.jpg,salt_pepper,Spatial Gaussian,1,gaussian,52.12890001712367
+015_001.jpg,salt_pepper,Frequency Gaussian,1,frequency_low,76.31860004039481
+015_001.jpg,salt_pepper,Hybrid,1,median,45.63400003826246
+015_001.jpg,salt_pepper,Hybrid,2,frequency_sharpen,76.93749997997656
+015_001.jpg,gaussian_blur,Spatial Sharpening,1,laplacian,38.22210000362247
+015_001.jpg,gaussian_blur,Frequency Sharpening,1,frequency_sharpen,81.27370005240664
+015_001.jpg,gaussian_blur,Hybrid,1,median,29.921299952547997
+015_001.jpg,gaussian_blur,Hybrid,2,frequency_sharpen,72.78539997059852
+015_001.jpg,uneven_illumination,Gamma Correction,1,gamma,20.689599972683936
+015_001.jpg,uneven_illumination,Contrast Stretching,1,stretch,20.961600006558
+015_001.jpg,uneven_illumination,Histogram Equalization,1,equalize,110.70060002384707
+015_001.jpg,uneven_illumination,Document Enhancement,1,median,38.651500013656914
+015_001.jpg,uneven_illumination,Document Enhancement,2,stretch,20.451399963349104
+015_001.jpg,uneven_illumination,Document Enhancement,3,laplacian,27.828199963551015
+015_001.jpg,low_light,Gamma Correction,1,gamma,20.9364999900572
+015_001.jpg,low_light,Contrast Stretching,1,stretch,21.008400013670325
+015_001.jpg,low_light,Histogram Equalization,1,equalize,109.81479997280985
+015_001.jpg,low_light,Log Transformation,1,log,20.614300039596856
+015_001.jpg,low_contrast,Contrast Stretching,1,stretch,19.876600010320544
+015_001.jpg,low_contrast,Histogram Equalization,1,equalize,112.13749996386468
+015_001.jpg,low_contrast,Gamma Correction,1,gamma,21.18859998881817
+015_001.jpg,low_contrast,Document Enhancement,1,median,36.00439999718219
+015_001.jpg,low_contrast,Document Enhancement,2,stretch,20.92619996983558
+015_001.jpg,low_contrast,Document Enhancement,3,laplacian,28.107099991757423
+015_001.jpg,noisy_low_light,Gaussian Only,1,gaussian,60.894599999301136
+015_001.jpg,noisy_low_light,Gamma Only,1,gamma,20.20460000494495
+015_001.jpg,noisy_low_light,Gaussian then Gamma,1,gaussian,31.22800000710413
+015_001.jpg,noisy_low_light,Gaussian then Gamma,2,gamma,22.224500018637627
+015_001.jpg,noisy_low_light,Gamma then Gaussian,1,gamma,22.26260001771152
+015_001.jpg,noisy_low_light,Gamma then Gaussian,2,gaussian,31.040600035339594
+015_001.jpg,noisy_low_light,Frequency then Gamma,1,frequency_low,69.07000002684072
+015_001.jpg,noisy_low_light,Frequency then Gamma,2,gamma,21.409600041806698
+015_001.jpg,noisy_low_contrast,Median Only,1,median,37.343000003602356
+015_001.jpg,noisy_low_contrast,Stretch Only,1,stretch,20.61380003578961
+015_001.jpg,noisy_low_contrast,Median then Stretch,1,median,37.70519996760413
+015_001.jpg,noisy_low_contrast,Median then Stretch,2,stretch,20.649999962188303
+015_001.jpg,noisy_low_contrast,Stretch then Median,1,stretch,19.96020000660792
+015_001.jpg,noisy_low_contrast,Stretch then Median,2,median,37.16559999156743
+015_001.jpg,noisy_low_contrast,Document Enhancement,1,median,37.16430003987625
+015_001.jpg,noisy_low_contrast,Document Enhancement,2,stretch,20.161999971605837
+015_001.jpg,noisy_low_contrast,Document Enhancement,3,laplacian,28.350300039164722
+015_001.jpg,noisy_blur,Gaussian Only,1,gaussian,57.08790000062436
+015_001.jpg,noisy_blur,Sharpening Only,1,laplacian,34.714700013864785
+015_001.jpg,noisy_blur,Gaussian then Sharpen,1,gaussian,34.75849999813363
+015_001.jpg,noisy_blur,Gaussian then Sharpen,2,laplacian,28.564800042659044
+015_001.jpg,noisy_blur,Sharpen then Gaussian,1,laplacian,28.191199991852045
+015_001.jpg,noisy_blur,Sharpen then Gaussian,2,gaussian,30.241500004194677
+015_001.jpg,noisy_blur,Hybrid,1,median,53.045000007841736
+015_001.jpg,noisy_blur,Hybrid,2,frequency_sharpen,69.7476000059396
+016_008.jpg,gaussian_noise,Spatial Gaussian,1,gaussian,55.42250000871718
+016_008.jpg,gaussian_noise,Spatial Median,1,median,53.89680003281683
+016_008.jpg,gaussian_noise,Frequency Gaussian,1,frequency_low,68.11659998493269
+016_008.jpg,gaussian_noise,Hybrid,1,median,52.08709998987615
+016_008.jpg,gaussian_noise,Hybrid,2,frequency_sharpen,71.10499998088926
+016_008.jpg,salt_pepper,Spatial Median,1,median,38.96640002494678
+016_008.jpg,salt_pepper,Spatial Gaussian,1,gaussian,52.427500020712614
+016_008.jpg,salt_pepper,Frequency Gaussian,1,frequency_low,68.4948000125587
+016_008.jpg,salt_pepper,Hybrid,1,median,39.461800013668835
+016_008.jpg,salt_pepper,Hybrid,2,frequency_sharpen,73.52220005122945
+016_008.jpg,gaussian_blur,Spatial Sharpening,1,laplacian,32.24229998886585
+016_008.jpg,gaussian_blur,Frequency Sharpening,1,frequency_sharpen,72.32820003991947
+016_008.jpg,gaussian_blur,Hybrid,1,median,29.809399973601103
+016_008.jpg,gaussian_blur,Hybrid,2,frequency_sharpen,72.61329999892041
+016_008.jpg,uneven_illumination,Gamma Correction,1,gamma,21.06550004100427
+016_008.jpg,uneven_illumination,Contrast Stretching,1,stretch,20.415699982549995
+016_008.jpg,uneven_illumination,Histogram Equalization,1,equalize,130.41240000166
+016_008.jpg,uneven_illumination,Document Enhancement,1,median,35.53609998198226
+016_008.jpg,uneven_illumination,Document Enhancement,2,stretch,20.253099966794252
+016_008.jpg,uneven_illumination,Document Enhancement,3,laplacian,28.500999964307994
+016_008.jpg,low_light,Gamma Correction,1,gamma,19.99399997293949
+016_008.jpg,low_light,Contrast Stretching,1,stretch,19.8505999869667
+016_008.jpg,low_light,Histogram Equalization,1,equalize,115.59419997502118
+016_008.jpg,low_light,Log Transformation,1,log,20.28470003278926
+016_008.jpg,low_contrast,Contrast Stretching,1,stretch,19.05940001597628
+016_008.jpg,low_contrast,Histogram Equalization,1,equalize,111.92400002619252
+016_008.jpg,low_contrast,Gamma Correction,1,gamma,21.10559999709949
+016_008.jpg,low_contrast,Document Enhancement,1,median,34.538500010967255
+016_008.jpg,low_contrast,Document Enhancement,2,stretch,20.055400033015758
+016_008.jpg,low_contrast,Document Enhancement,3,laplacian,28.966200014110655
+016_008.jpg,noisy_low_light,Gaussian Only,1,gaussian,56.99299997650087
+016_008.jpg,noisy_low_light,Gamma Only,1,gamma,19.822700007352978
+016_008.jpg,noisy_low_light,Gaussian then Gamma,1,gaussian,29.26300000399351
+016_008.jpg,noisy_low_light,Gaussian then Gamma,2,gamma,20.959099987521768
+016_008.jpg,noisy_low_light,Gamma then Gaussian,1,gamma,19.877599959727377
+016_008.jpg,noisy_low_light,Gamma then Gaussian,2,gaussian,29.60990002611652
+016_008.jpg,noisy_low_light,Frequency then Gamma,1,frequency_low,67.14570004260167
+016_008.jpg,noisy_low_light,Frequency then Gamma,2,gamma,20.974099985323846
+016_008.jpg,noisy_low_contrast,Median Only,1,median,35.54909996455535
+016_008.jpg,noisy_low_contrast,Stretch Only,1,stretch,20.575899980030954
+016_008.jpg,noisy_low_contrast,Median then Stretch,1,median,36.316099984105676
+016_008.jpg,noisy_low_contrast,Median then Stretch,2,stretch,21.36200002860278
+016_008.jpg,noisy_low_contrast,Stretch then Median,1,stretch,20.104700000956655
+016_008.jpg,noisy_low_contrast,Stretch then Median,2,median,35.935699997935444
+016_008.jpg,noisy_low_contrast,Document Enhancement,1,median,34.768000012263656
+016_008.jpg,noisy_low_contrast,Document Enhancement,2,stretch,20.871900022029877
+016_008.jpg,noisy_low_contrast,Document Enhancement,3,laplacian,28.164599963929504
+016_008.jpg,noisy_blur,Gaussian Only,1,gaussian,53.439499984961
+016_008.jpg,noisy_blur,Sharpening Only,1,laplacian,33.4722000407055
+016_008.jpg,noisy_blur,Gaussian then Sharpen,1,gaussian,29.69280001707375
+016_008.jpg,noisy_blur,Gaussian then Sharpen,2,laplacian,28.04669999750331
+016_008.jpg,noisy_blur,Sharpen then Gaussian,1,laplacian,27.697299956344068
+016_008.jpg,noisy_blur,Sharpen then Gaussian,2,gaussian,31.60400001797825
+016_008.jpg,noisy_blur,Hybrid,1,median,52.68160003470257
+016_008.jpg,noisy_blur,Hybrid,2,frequency_sharpen,73.26659996761009
+020_010.jpg,gaussian_noise,Spatial Gaussian,1,gaussian,52.51680000219494
+020_010.jpg,gaussian_noise,Spatial Median,1,median,52.433100005146116
+020_010.jpg,gaussian_noise,Frequency Gaussian,1,frequency_low,68.88999999500811
+020_010.jpg,gaussian_noise,Hybrid,1,median,50.91260001063347
+020_010.jpg,gaussian_noise,Hybrid,2,frequency_sharpen,72.29460001690313
+020_010.jpg,salt_pepper,Spatial Median,1,median,44.102100015152246
+020_010.jpg,salt_pepper,Spatial Gaussian,1,gaussian,56.87850003596395
+020_010.jpg,salt_pepper,Frequency Gaussian,1,frequency_low,67.67779996152967
+020_010.jpg,salt_pepper,Hybrid,1,median,43.82120002992451
+020_010.jpg,salt_pepper,Hybrid,2,frequency_sharpen,73.14439996844158
+020_010.jpg,gaussian_blur,Spatial Sharpening,1,laplacian,32.89929998572916
+020_010.jpg,gaussian_blur,Frequency Sharpening,1,frequency_sharpen,72.31560000218451
+020_010.jpg,gaussian_blur,Hybrid,1,median,31.67670004768297
+020_010.jpg,gaussian_blur,Hybrid,2,frequency_sharpen,74.26500000292435
+020_010.jpg,uneven_illumination,Gamma Correction,1,gamma,20.93790000071749
+020_010.jpg,uneven_illumination,Contrast Stretching,1,stretch,20.56609996361658
+020_010.jpg,uneven_illumination,Histogram Equalization,1,equalize,111.23899999074638
+020_010.jpg,uneven_illumination,Document Enhancement,1,median,42.03769995365292
+020_010.jpg,uneven_illumination,Document Enhancement,2,stretch,21.63760003168136
+020_010.jpg,uneven_illumination,Document Enhancement,3,laplacian,28.28680002130568
+020_010.jpg,low_light,Gamma Correction,1,gamma,20.837599993683398
+020_010.jpg,low_light,Contrast Stretching,1,stretch,20.03109996439889
+020_010.jpg,low_light,Histogram Equalization,1,equalize,109.40889996709302
+020_010.jpg,low_light,Log Transformation,1,log,20.8138000452891
+020_010.jpg,low_contrast,Contrast Stretching,1,stretch,20.717800012789667
+020_010.jpg,low_contrast,Histogram Equalization,1,equalize,111.69200000585988
+020_010.jpg,low_contrast,Gamma Correction,1,gamma,20.914599997922778
+020_010.jpg,low_contrast,Document Enhancement,1,median,40.136000025086105
+020_010.jpg,low_contrast,Document Enhancement,2,stretch,21.31119999103248
+020_010.jpg,low_contrast,Document Enhancement,3,laplacian,28.043400030583143
+020_010.jpg,noisy_low_light,Gaussian Only,1,gaussian,53.96779999136925
+020_010.jpg,noisy_low_light,Gamma Only,1,gamma,21.5201000100933
+020_010.jpg,noisy_low_light,Gaussian then Gamma,1,gaussian,29.7359999967739
+020_010.jpg,noisy_low_light,Gaussian then Gamma,2,gamma,20.965499978046864
+020_010.jpg,noisy_low_light,Gamma then Gaussian,1,gamma,21.477799979038537
+020_010.jpg,noisy_low_light,Gamma then Gaussian,2,gaussian,31.425599998328835
+020_010.jpg,noisy_low_light,Frequency then Gamma,1,frequency_low,68.11839999863878
+020_010.jpg,noisy_low_light,Frequency then Gamma,2,gamma,20.969700010027736
+020_010.jpg,noisy_low_contrast,Median Only,1,median,41.130200028419495
+020_010.jpg,noisy_low_contrast,Stretch Only,1,stretch,20.820500038098544
+020_010.jpg,noisy_low_contrast,Median then Stretch,1,median,41.137600026559085
+020_010.jpg,noisy_low_contrast,Median then Stretch,2,stretch,20.08300001034513
+020_010.jpg,noisy_low_contrast,Stretch then Median,1,stretch,20.904499979224056
+020_010.jpg,noisy_low_contrast,Stretch then Median,2,median,42.326000053435564
+020_010.jpg,noisy_low_contrast,Document Enhancement,1,median,41.0237000323832
+020_010.jpg,noisy_low_contrast,Document Enhancement,2,stretch,20.637499983422458
+020_010.jpg,noisy_low_contrast,Document Enhancement,3,laplacian,27.353799960110337
+020_010.jpg,noisy_blur,Gaussian Only,1,gaussian,52.187499997671694
+020_010.jpg,noisy_blur,Sharpening Only,1,laplacian,34.24240002641454
+020_010.jpg,noisy_blur,Gaussian then Sharpen,1,gaussian,31.509699998423457
+020_010.jpg,noisy_blur,Gaussian then Sharpen,2,laplacian,28.171499958261847
+020_010.jpg,noisy_blur,Sharpen then Gaussian,1,laplacian,27.80799998436123
+020_010.jpg,noisy_blur,Sharpen then Gaussian,2,gaussian,30.16830002889037
+020_010.jpg,noisy_blur,Hybrid,1,median,52.169499977026135
+020_010.jpg,noisy_blur,Hybrid,2,frequency_sharpen,73.4890999738127
+021_002.jpg,gaussian_noise,Spatial Gaussian,1,gaussian,52.66330001177266
+021_002.jpg,gaussian_noise,Spatial Median,1,median,52.019800001289696
+021_002.jpg,gaussian_noise,Frequency Gaussian,1,frequency_low,68.10009997570887
+021_002.jpg,gaussian_noise,Hybrid,1,median,51.673299982212484
+021_002.jpg,gaussian_noise,Hybrid,2,frequency_sharpen,69.74489998538047
+021_002.jpg,salt_pepper,Spatial Median,1,median,46.94450000533834
+021_002.jpg,salt_pepper,Spatial Gaussian,1,gaussian,57.04069999046624
+021_002.jpg,salt_pepper,Frequency Gaussian,1,frequency_low,68.31699999747798
+021_002.jpg,salt_pepper,Hybrid,1,median,46.54770001070574
+021_002.jpg,salt_pepper,Hybrid,2,frequency_sharpen,69.01110004400834
+021_002.jpg,gaussian_blur,Spatial Sharpening,1,laplacian,33.78659998998046
+021_002.jpg,gaussian_blur,Frequency Sharpening,1,frequency_sharpen,73.23619996896014
+021_002.jpg,gaussian_blur,Hybrid,1,median,33.57879997929558
+021_002.jpg,gaussian_blur,Hybrid,2,frequency_sharpen,70.29699999839067
+021_002.jpg,uneven_illumination,Gamma Correction,1,gamma,20.033099979627877
+021_002.jpg,uneven_illumination,Contrast Stretching,1,stretch,21.777299989480525
+021_002.jpg,uneven_illumination,Histogram Equalization,1,equalize,113.44929999904707
+021_002.jpg,uneven_illumination,Document Enhancement,1,median,44.93949998868629
+021_002.jpg,uneven_illumination,Document Enhancement,2,stretch,20.158100000116974
+021_002.jpg,uneven_illumination,Document Enhancement,3,laplacian,28.88110000640154
+021_002.jpg,low_light,Gamma Correction,1,gamma,21.239500027149916
+021_002.jpg,low_light,Contrast Stretching,1,stretch,19.052300020121038
+021_002.jpg,low_light,Histogram Equalization,1,equalize,109.43479998968542
+021_002.jpg,low_light,Log Transformation,1,log,20.071799983270466
+021_002.jpg,low_contrast,Contrast Stretching,1,stretch,20.239199977368116
+021_002.jpg,low_contrast,Histogram Equalization,1,equalize,113.8306999928318
+021_002.jpg,low_contrast,Gamma Correction,1,gamma,20.84050001576543
+021_002.jpg,low_contrast,Document Enhancement,1,median,41.69189999811351
+021_002.jpg,low_contrast,Document Enhancement,2,stretch,20.303099998272955
+021_002.jpg,low_contrast,Document Enhancement,3,laplacian,28.312600043136626
+021_002.jpg,noisy_low_light,Gaussian Only,1,gaussian,57.98159999540076
+021_002.jpg,noisy_low_light,Gamma Only,1,gamma,20.788100024219602
+021_002.jpg,noisy_low_light,Gaussian then Gamma,1,gaussian,29.63340003043413
+021_002.jpg,noisy_low_light,Gaussian then Gamma,2,gamma,21.81929996004328
+021_002.jpg,noisy_low_light,Gamma then Gaussian,1,gamma,19.572800025343895
+021_002.jpg,noisy_low_light,Gamma then Gaussian,2,gaussian,29.541099967900664
+021_002.jpg,noisy_low_light,Frequency then Gamma,1,frequency_low,67.67790002049878
+021_002.jpg,noisy_low_light,Frequency then Gamma,2,gamma,21.69779996620491
+021_002.jpg,noisy_low_contrast,Median Only,1,median,43.95309998653829
+021_002.jpg,noisy_low_contrast,Stretch Only,1,stretch,21.039700019173324
+021_002.jpg,noisy_low_contrast,Median then Stretch,1,median,44.9151000357233
+021_002.jpg,noisy_low_contrast,Median then Stretch,2,stretch,19.881199987139553
+021_002.jpg,noisy_low_contrast,Stretch then Median,1,stretch,21.24589995946735
+021_002.jpg,noisy_low_contrast,Stretch then Median,2,median,44.69820001395419
+021_002.jpg,noisy_low_contrast,Document Enhancement,1,median,44.208700011949986
+021_002.jpg,noisy_low_contrast,Document Enhancement,2,stretch,19.549200020264834
+021_002.jpg,noisy_low_contrast,Document Enhancement,3,laplacian,28.366399987135082
+021_002.jpg,noisy_blur,Gaussian Only,1,gaussian,52.47950000921264
+021_002.jpg,noisy_blur,Sharpening Only,1,laplacian,33.97629997925833
+021_002.jpg,noisy_blur,Gaussian then Sharpen,1,gaussian,31.26190003240481
+021_002.jpg,noisy_blur,Gaussian then Sharpen,2,laplacian,27.308700024150312
+021_002.jpg,noisy_blur,Sharpen then Gaussian,1,laplacian,27.252999949268997
+021_002.jpg,noisy_blur,Sharpen then Gaussian,2,gaussian,30.868400004692376
+021_002.jpg,noisy_blur,Hybrid,1,median,52.68580000847578
+021_002.jpg,noisy_blur,Hybrid,2,frequency_sharpen,75.07780002197251
+024_003.jpg,gaussian_noise,Spatial Gaussian,1,gaussian,52.275999973062426
+024_003.jpg,gaussian_noise,Spatial Median,1,median,50.5863000289537
+024_003.jpg,gaussian_noise,Frequency Gaussian,1,frequency_low,65.07749995216727
+024_003.jpg,gaussian_noise,Hybrid,1,median,50.320700043812394
+024_003.jpg,gaussian_noise,Hybrid,2,frequency_sharpen,72.75540003320202
+024_003.jpg,salt_pepper,Spatial Median,1,median,44.198399991728365
+024_003.jpg,salt_pepper,Spatial Gaussian,1,gaussian,57.98859999049455
+024_003.jpg,salt_pepper,Frequency Gaussian,1,frequency_low,68.84730001911521
+024_003.jpg,salt_pepper,Hybrid,1,median,45.01840000739321
+024_003.jpg,salt_pepper,Hybrid,2,frequency_sharpen,74.62400000076741
+024_003.jpg,gaussian_blur,Spatial Sharpening,1,laplacian,33.916199987288564
+024_003.jpg,gaussian_blur,Frequency Sharpening,1,frequency_sharpen,71.5597000089474
+024_003.jpg,gaussian_blur,Hybrid,1,median,33.742900006473064
+024_003.jpg,gaussian_blur,Hybrid,2,frequency_sharpen,74.03590000467375
+024_003.jpg,uneven_illumination,Gamma Correction,1,gamma,19.61620000656694
+024_003.jpg,uneven_illumination,Contrast Stretching,1,stretch,21.168600011151284
+024_003.jpg,uneven_illumination,Histogram Equalization,1,equalize,110.31030002050102
+024_003.jpg,uneven_illumination,Document Enhancement,1,median,41.8675999972038
+024_003.jpg,uneven_illumination,Document Enhancement,2,stretch,20.332799991592765
+024_003.jpg,uneven_illumination,Document Enhancement,3,laplacian,28.11930002644658
+024_003.jpg,low_light,Gamma Correction,1,gamma,22.484300017822534
+024_003.jpg,low_light,Contrast Stretching,1,stretch,20.741500018630177
+024_003.jpg,low_light,Histogram Equalization,1,equalize,110.76710000634193
+024_003.jpg,low_light,Log Transformation,1,log,20.157999999355525
+024_003.jpg,low_contrast,Contrast Stretching,1,stretch,20.55600000312552
+024_003.jpg,low_contrast,Histogram Equalization,1,equalize,108.72680001193658
+024_003.jpg,low_contrast,Gamma Correction,1,gamma,21.14239998627454
+024_003.jpg,low_contrast,Document Enhancement,1,median,39.19839998707175
+024_003.jpg,low_contrast,Document Enhancement,2,stretch,21.06969995656982
+024_003.jpg,low_contrast,Document Enhancement,3,laplacian,28.004899970255792
+024_003.jpg,noisy_low_light,Gaussian Only,1,gaussian,52.35660000471398
+024_003.jpg,noisy_low_light,Gamma Only,1,gamma,21.094499970786273
+024_003.jpg,noisy_low_light,Gaussian then Gamma,1,gaussian,29.223599995020777
+024_003.jpg,noisy_low_light,Gaussian then Gamma,2,gamma,21.013000048696995
+024_003.jpg,noisy_low_light,Gamma then Gaussian,1,gamma,21.69069997034967
+024_003.jpg,noisy_low_light,Gamma then Gaussian,2,gaussian,29.80850002495572
+024_003.jpg,noisy_low_light,Frequency then Gamma,1,frequency_low,68.13719996716827
+024_003.jpg,noisy_low_light,Frequency then Gamma,2,gamma,21.14270004676655
+024_003.jpg,noisy_low_contrast,Median Only,1,median,41.24610003782436
+024_003.jpg,noisy_low_contrast,Stretch Only,1,stretch,20.511700015049428
+024_003.jpg,noisy_low_contrast,Median then Stretch,1,median,40.94099998474121
+024_003.jpg,noisy_low_contrast,Median then Stretch,2,stretch,19.259900029283017
+024_003.jpg,noisy_low_contrast,Stretch then Median,1,stretch,20.772399962879717
+024_003.jpg,noisy_low_contrast,Stretch then Median,2,median,40.30880000209436
+024_003.jpg,noisy_low_contrast,Document Enhancement,1,median,41.421799978706986
+024_003.jpg,noisy_low_contrast,Document Enhancement,2,stretch,20.809500012546778
+024_003.jpg,noisy_low_contrast,Document Enhancement,3,laplacian,27.89700002176687
+024_003.jpg,noisy_blur,Gaussian Only,1,gaussian,51.961799967102706
+024_003.jpg,noisy_blur,Sharpening Only,1,laplacian,33.1929000094533
+024_003.jpg,noisy_blur,Gaussian then Sharpen,1,gaussian,30.55219998350367
+024_003.jpg,noisy_blur,Gaussian then Sharpen,2,laplacian,27.903499954845756
+024_003.jpg,noisy_blur,Sharpen then Gaussian,1,laplacian,28.791400021873415
+024_003.jpg,noisy_blur,Sharpen then Gaussian,2,gaussian,29.924699978437275
+024_003.jpg,noisy_blur,Hybrid,1,median,50.58500001905486
+024_003.jpg,noisy_blur,Hybrid,2,frequency_sharpen,72.46880000457168
+025_004.jpg,gaussian_noise,Spatial Gaussian,1,gaussian,52.77149996254593
+025_004.jpg,gaussian_noise,Spatial Median,1,median,51.885200024116784
+025_004.jpg,gaussian_noise,Frequency Gaussian,1,frequency_low,69.26530000055209
+025_004.jpg,gaussian_noise,Hybrid,1,median,51.835999998729676
+025_004.jpg,gaussian_noise,Hybrid,2,frequency_sharpen,73.32789996871725
+025_004.jpg,salt_pepper,Spatial Median,1,median,43.696200009435415
+025_004.jpg,salt_pepper,Spatial Gaussian,1,gaussian,57.63739999383688
+025_004.jpg,salt_pepper,Frequency Gaussian,1,frequency_low,78.2677999814041
+025_004.jpg,salt_pepper,Hybrid,1,median,43.39669999899343
+025_004.jpg,salt_pepper,Hybrid,2,frequency_sharpen,72.46210001176223
+025_004.jpg,gaussian_blur,Spatial Sharpening,1,laplacian,33.51719997590408
+025_004.jpg,gaussian_blur,Frequency Sharpening,1,frequency_sharpen,74.29229997796938
+025_004.jpg,gaussian_blur,Hybrid,1,median,32.48419996816665
+025_004.jpg,gaussian_blur,Hybrid,2,frequency_sharpen,70.45800000196323
+025_004.jpg,uneven_illumination,Gamma Correction,1,gamma,21.0046999854967
+025_004.jpg,uneven_illumination,Contrast Stretching,1,stretch,20.406599971465766
+025_004.jpg,uneven_illumination,Histogram Equalization,1,equalize,110.79110001446679
+025_004.jpg,uneven_illumination,Document Enhancement,1,median,40.423400001600385
+025_004.jpg,uneven_illumination,Document Enhancement,2,stretch,21.47880004486069
+025_004.jpg,uneven_illumination,Document Enhancement,3,laplacian,28.933399997185916
+025_004.jpg,low_light,Gamma Correction,1,gamma,21.42219996312633
+025_004.jpg,low_light,Contrast Stretching,1,stretch,20.552400033921003
+025_004.jpg,low_light,Histogram Equalization,1,equalize,110.08540005423129
+025_004.jpg,low_light,Log Transformation,1,log,20.710500015411526
+025_004.jpg,low_contrast,Contrast Stretching,1,stretch,20.89660003548488
+025_004.jpg,low_contrast,Histogram Equalization,1,equalize,118.09260002337396
+025_004.jpg,low_contrast,Gamma Correction,1,gamma,20.935599983204156
+025_004.jpg,low_contrast,Document Enhancement,1,median,40.940299979411066
+025_004.jpg,low_contrast,Document Enhancement,2,stretch,19.597699982114136
+025_004.jpg,low_contrast,Document Enhancement,3,laplacian,27.96209999360144
+025_004.jpg,noisy_low_light,Gaussian Only,1,gaussian,55.338900012429804
+025_004.jpg,noisy_low_light,Gamma Only,1,gamma,21.781600022222847
+025_004.jpg,noisy_low_light,Gaussian then Gamma,1,gaussian,35.02090001711622
+025_004.jpg,noisy_low_light,Gaussian then Gamma,2,gamma,20.875200047157705
+025_004.jpg,noisy_low_light,Gamma then Gaussian,1,gamma,19.257300009485334
+025_004.jpg,noisy_low_light,Gamma then Gaussian,2,gaussian,30.3505000192672
+025_004.jpg,noisy_low_light,Frequency then Gamma,1,frequency_low,64.90060000214726
+025_004.jpg,noisy_low_light,Frequency then Gamma,2,gamma,19.926499982830137
+025_004.jpg,noisy_low_contrast,Median Only,1,median,40.88240000419319
+025_004.jpg,noisy_low_contrast,Stretch Only,1,stretch,20.18209995003417
+025_004.jpg,noisy_low_contrast,Median then Stretch,1,median,40.061599982436746
+025_004.jpg,noisy_low_contrast,Median then Stretch,2,stretch,21.243800001684576
+025_004.jpg,noisy_low_contrast,Stretch then Median,1,stretch,19.326400011777878
+025_004.jpg,noisy_low_contrast,Stretch then Median,2,median,39.688399992883205
+025_004.jpg,noisy_low_contrast,Document Enhancement,1,median,39.94950000196695
+025_004.jpg,noisy_low_contrast,Document Enhancement,2,stretch,21.393499977421016
+025_004.jpg,noisy_low_contrast,Document Enhancement,3,laplacian,28.060499986167997
+025_004.jpg,noisy_blur,Gaussian Only,1,gaussian,52.803699974901974
+025_004.jpg,noisy_blur,Sharpening Only,1,laplacian,35.34770000260323
+025_004.jpg,noisy_blur,Gaussian then Sharpen,1,gaussian,29.511499975342304
+025_004.jpg,noisy_blur,Gaussian then Sharpen,2,laplacian,28.256800025701523
+025_004.jpg,noisy_blur,Sharpen then Gaussian,1,laplacian,28.670999978203326
+025_004.jpg,noisy_blur,Sharpen then Gaussian,2,gaussian,29.760400007944554
+025_004.jpg,noisy_blur,Hybrid,1,median,51.93269997835159
+025_004.jpg,noisy_blur,Hybrid,2,frequency_sharpen,69.50159999541938

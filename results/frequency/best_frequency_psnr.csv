@@ -1,0 +1,3 @@
+noise_type,filter,cutoff,MSE,PSNR_dB,SSIM,edge_preservation
+gaussian_noise,gaussian_low,150,239.655029935,24.480378872,0.702125520842,0.85769490088
+salt_pepper,gaussian_low,150,350.994203176,22.7563154385,0.608549906428,0.832157692842

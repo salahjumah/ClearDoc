@@ -1,0 +1,31 @@
+test_number,test_name,status
+1,Identical images MSE,PASSED
+2,Maximum possible MSE,PASSED
+3,Maximum possible RMSE,PASSED
+4,Maximum possible MAE,PASSED
+5,Infinite PSNR for identical images,PASSED
+6,Zero PSNR for maximum error,PASSED
+7,Identical images SSIM,PASSED
+8,Constant image entropy,PASSED
+9,Constant image brightness,PASSED
+10,Constant image RMS contrast,PASSED
+11,Identical image edge preservation,PASSED
+12,Constant image gradient,PASSED
+13,Manual MSE versus scikit-image,PASSED
+14,Manual PSNR versus scikit-image,PASSED
+15,Manual SSIM versus scikit-image,PASSED
+16,Manual entropy versus scikit-image,PASSED
+17,MSE symmetry,PASSED
+18,SSIM symmetry,PASSED
+19,Maximum 8-bit entropy,PASSED
+20,Different image dimensions,PASSED
+21,Negative MSE rejection,PASSED
+22,Even SSIM window rejection,PASSED
+23,Empty image rejection,PASSED
+24,NaN rejection,PASSED
+25,Color image rejection,PASSED
+26,Out-of-range intensity rejection,PASSED
+27,Perfect image restoration,PASSED
+28,RMS contrast correctness,PASSED
+29,Oversized SSIM window rejection,PASSED
+30,SSIM score range,PASSED

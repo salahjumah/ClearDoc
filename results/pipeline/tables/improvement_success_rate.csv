@@ -1,0 +1,39 @@
+degradation,method,PSNR_improved,SSIM_improved,both_improved
+gaussian_blur,Frequency Sharpening,100.0,100.0,100.0
+gaussian_blur,Hybrid,100.0,100.0,100.0
+gaussian_blur,Spatial Sharpening,100.0,100.0,100.0
+gaussian_noise,Frequency Gaussian,66.66666666666666,100.0,66.66666666666666
+gaussian_noise,Hybrid,83.33333333333334,100.0,83.33333333333334
+gaussian_noise,Spatial Gaussian,75.0,100.0,75.0
+gaussian_noise,Spatial Median,83.33333333333334,100.0,83.33333333333334
+low_contrast,Contrast Stretching,91.66666666666666,100.0,91.66666666666666
+low_contrast,Document Enhancement,50.0,83.33333333333334,50.0
+low_contrast,Gamma Correction,0.0,0.0,0.0
+low_contrast,Histogram Equalization,0.0,0.0,0.0
+low_light,Contrast Stretching,100.0,100.0,100.0
+low_light,Gamma Correction,100.0,100.0,100.0
+low_light,Histogram Equalization,100.0,50.0,50.0
+low_light,Log Transformation,100.0,100.0,100.0
+noisy_blur,Gaussian Only,91.66666666666666,100.0,91.66666666666666
+noisy_blur,Gaussian then Sharpen,100.0,100.0,100.0
+noisy_blur,Hybrid,100.0,100.0,100.0
+noisy_blur,Sharpen then Gaussian,100.0,100.0,100.0
+noisy_blur,Sharpening Only,0.0,0.0,0.0
+noisy_low_contrast,Document Enhancement,58.333333333333336,100.0,58.333333333333336
+noisy_low_contrast,Median Only,100.0,100.0,100.0
+noisy_low_contrast,Median then Stretch,58.333333333333336,100.0,58.333333333333336
+noisy_low_contrast,Stretch Only,0.0,0.0,0.0
+noisy_low_contrast,Stretch then Median,100.0,100.0,100.0
+noisy_low_light,Frequency then Gamma,100.0,100.0,100.0
+noisy_low_light,Gamma Only,100.0,100.0,100.0
+noisy_low_light,Gamma then Gaussian,100.0,100.0,100.0
+noisy_low_light,Gaussian Only,8.333333333333332,100.0,8.333333333333332
+noisy_low_light,Gaussian then Gamma,100.0,100.0,100.0
+salt_pepper,Frequency Gaussian,100.0,100.0,100.0
+salt_pepper,Hybrid,100.0,100.0,100.0
+salt_pepper,Spatial Gaussian,100.0,100.0,100.0
+salt_pepper,Spatial Median,100.0,100.0,100.0
+uneven_illumination,Contrast Stretching,100.0,100.0,100.0
+uneven_illumination,Document Enhancement,83.33333333333334,50.0,50.0
+uneven_illumination,Gamma Correction,100.0,100.0,100.0
+uneven_illumination,Histogram Equalization,0.0,8.333333333333332,0.0

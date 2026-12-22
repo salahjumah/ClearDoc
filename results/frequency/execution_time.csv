@@ -1,0 +1,20 @@
+domain,filter,cutoff,execution_time_ms
+Spatial,Mean 3x3,,31.6378999851
+Spatial,Median 3x3,,41.9774000184
+Spatial,Gaussian 3x3,,22.0165000064
+Spatial,Gaussian 9x9,,157.600100036
+Frequency,ideal_low,10,70.0893999892
+Frequency,ideal_low,30,54.9563000095
+Frequency,ideal_low,50,52.8653999791
+Frequency,ideal_low,100,56.9962000009
+Frequency,ideal_low,150,55.8453000267
+Frequency,gaussian_low,10,64.0611000126
+Frequency,gaussian_low,30,64.7091999999
+Frequency,gaussian_low,50,58.1611000234
+Frequency,gaussian_low,100,65.1779999607
+Frequency,gaussian_low,150,52.4199999636
+Frequency,butterworth_low,10,74.9970999896
+Frequency,butterworth_low,30,80.8768999996
+Frequency,butterworth_low,50,77.835300006
+Frequency,butterworth_low,100,79.0157999727
+Frequency,butterworth_low,150,60.2450000006

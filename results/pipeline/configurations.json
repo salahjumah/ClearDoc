@@ -1,0 +1,456 @@
+{
+    "gaussian_noise": {
+        "Spatial Gaussian": [
+            {
+                "name": "gaussian",
+                "params": {
+                    "kernel_size": 5,
+                    "sigma": 1.0
+                }
+            }
+        ],
+        "Spatial Median": [
+            {
+                "name": "median",
+                "params": {
+                    "kernel_size": 3
+                }
+            }
+        ],
+        "Frequency Gaussian": [
+            {
+                "name": "frequency_low",
+                "params": {
+                    "filter_type": "gaussian_low",
+                    "cutoff": 100,
+                    "order": 2
+                }
+            }
+        ],
+        "Hybrid": [
+            {
+                "name": "median",
+                "params": {
+                    "kernel_size": 3
+                }
+            },
+            {
+                "name": "frequency_sharpen",
+                "params": {
+                    "filter_type": "gaussian_high",
+                    "cutoff": 50,
+                    "alpha": 0.5,
+                    "order": 2
+                }
+            }
+        ]
+    },
+    "salt_pepper": {
+        "Spatial Median": [
+            {
+                "name": "median",
+                "params": {
+                    "kernel_size": 3
+                }
+            }
+        ],
+        "Spatial Gaussian": [
+            {
+                "name": "gaussian",
+                "params": {
+                    "kernel_size": 5,
+                    "sigma": 1.0
+                }
+            }
+        ],
+        "Frequency Gaussian": [
+            {
+                "name": "frequency_low",
+                "params": {
+                    "filter_type": "gaussian_low",
+                    "cutoff": 100,
+                    "order": 2
+                }
+            }
+        ],
+        "Hybrid": [
+            {
+                "name": "median",
+                "params": {
+                    "kernel_size": 3
+                }
+            },
+            {
+                "name": "frequency_sharpen",
+                "params": {
+                    "filter_type": "gaussian_high",
+                    "cutoff": 50,
+                    "alpha": 0.5,
+                    "order": 2
+                }
+            }
+        ]
+    },
+    "gaussian_blur": {
+        "Spatial Sharpening": [
+            {
+                "name": "laplacian",
+                "params": {
+                    "alpha": 0.5,
+                    "connectivity": 8
+                }
+            }
+        ],
+        "Frequency Sharpening": [
+            {
+                "name": "frequency_sharpen",
+                "params": {
+                    "filter_type": "gaussian_high",
+                    "cutoff": 50,
+                    "alpha": 0.5,
+                    "order": 2
+                }
+            }
+        ],
+        "Hybrid": [
+            {
+                "name": "median",
+                "params": {
+                    "kernel_size": 3
+                }
+            },
+            {
+                "name": "frequency_sharpen",
+                "params": {
+                    "filter_type": "gaussian_high",
+                    "cutoff": 50,
+                    "alpha": 0.5,
+                    "order": 2
+                }
+            }
+        ]
+    },
+    "uneven_illumination": {
+        "Gamma Correction": [
+            {
+                "name": "gamma",
+                "params": {
+                    "gamma": 0.5
+                }
+            }
+        ],
+        "Contrast Stretching": [
+            {
+                "name": "stretch",
+                "params": {
+                    "output_min": 0,
+                    "output_max": 255
+                }
+            }
+        ],
+        "Histogram Equalization": [
+            {
+                "name": "equalize",
+                "params": {}
+            }
+        ],
+        "Document Enhancement": [
+            {
+                "name": "median",
+                "params": {
+                    "kernel_size": 3
+                }
+            },
+            {
+                "name": "stretch",
+                "params": {
+                    "output_min": 0,
+                    "output_max": 255
+                }
+            },
+            {
+                "name": "laplacian",
+                "params": {
+                    "alpha": 0.25,
+                    "connectivity": 4
+                }
+            }
+        ]
+    },
+    "low_light": {
+        "Gamma Correction": [
+            {
+                "name": "gamma",
+                "params": {
+                    "gamma": 0.5
+                }
+            }
+        ],
+        "Contrast Stretching": [
+            {
+                "name": "stretch",
+                "params": {
+                    "output_min": 0,
+                    "output_max": 255
+                }
+            }
+        ],
+        "Histogram Equalization": [
+            {
+                "name": "equalize",
+                "params": {}
+            }
+        ],
+        "Log Transformation": [
+            {
+                "name": "log",
+                "params": {}
+            }
+        ]
+    },
+    "low_contrast": {
+        "Contrast Stretching": [
+            {
+                "name": "stretch",
+                "params": {
+                    "output_min": 0,
+                    "output_max": 255
+                }
+            }
+        ],
+        "Histogram Equalization": [
+            {
+                "name": "equalize",
+                "params": {}
+            }
+        ],
+        "Gamma Correction": [
+            {
+                "name": "gamma",
+                "params": {
+                    "gamma": 0.5
+                }
+            }
+        ],
+        "Document Enhancement": [
+            {
+                "name": "median",
+                "params": {
+                    "kernel_size": 3
+                }
+            },
+            {
+                "name": "stretch",
+                "params": {
+                    "output_min": 0,
+                    "output_max": 255
+                }
+            },
+            {
+                "name": "laplacian",
+                "params": {
+                    "alpha": 0.25,
+                    "connectivity": 4
+                }
+            }
+        ]
+    },
+    "noisy_low_light": {
+        "Gaussian Only": [
+            {
+                "name": "gaussian",
+                "params": {
+                    "kernel_size": 5,
+                    "sigma": 1.0
+                }
+            }
+        ],
+        "Gamma Only": [
+            {
+                "name": "gamma",
+                "params": {
+                    "gamma": 0.5
+                }
+            }
+        ],
+        "Gaussian then Gamma": [
+            {
+                "name": "gaussian",
+                "params": {
+                    "kernel_size": 3,
+                    "sigma": 1.0
+                }
+            },
+            {
+                "name": "gamma",
+                "params": {
+                    "gamma": 0.5
+                }
+            }
+        ],
+        "Gamma then Gaussian": [
+            {
+                "name": "gamma",
+                "params": {
+                    "gamma": 0.5
+                }
+            },
+            {
+                "name": "gaussian",
+                "params": {
+                    "kernel_size": 3,
+                    "sigma": 1.0
+                }
+            }
+        ],
+        "Frequency then Gamma": [
+            {
+                "name": "frequency_low",
+                "params": {
+                    "filter_type": "gaussian_low",
+                    "cutoff": 100
+                }
+            },
+            {
+                "name": "gamma",
+                "params": {
+                    "gamma": 0.5
+                }
+            }
+        ]
+    },
+    "noisy_low_contrast": {
+        "Median Only": [
+            {
+                "name": "median",
+                "params": {
+                    "kernel_size": 3
+                }
+            }
+        ],
+        "Stretch Only": [
+            {
+                "name": "stretch",
+                "params": {
+                    "output_min": 0,
+                    "output_max": 255
+                }
+            }
+        ],
+        "Median then Stretch": [
+            {
+                "name": "median",
+                "params": {
+                    "kernel_size": 3
+                }
+            },
+            {
+                "name": "stretch",
+                "params": {}
+            }
+        ],
+        "Stretch then Median": [
+            {
+                "name": "stretch",
+                "params": {}
+            },
+            {
+                "name": "median",
+                "params": {
+                    "kernel_size": 3
+                }
+            }
+        ],
+        "Document Enhancement": [
+            {
+                "name": "median",
+                "params": {
+                    "kernel_size": 3
+                }
+            },
+            {
+                "name": "stretch",
+                "params": {
+                    "output_min": 0,
+                    "output_max": 255
+                }
+            },
+            {
+                "name": "laplacian",
+                "params": {
+                    "alpha": 0.25,
+                    "connectivity": 4
+                }
+            }
+        ]
+    },
+    "noisy_blur": {
+        "Gaussian Only": [
+            {
+                "name": "gaussian",
+                "params": {
+                    "kernel_size": 5,
+                    "sigma": 1.0
+                }
+            }
+        ],
+        "Sharpening Only": [
+            {
+                "name": "laplacian",
+                "params": {
+                    "alpha": 0.5,
+                    "connectivity": 8
+                }
+            }
+        ],
+        "Gaussian then Sharpen": [
+            {
+                "name": "gaussian",
+                "params": {
+                    "kernel_size": 3,
+                    "sigma": 1.0
+                }
+            },
+            {
+                "name": "laplacian",
+                "params": {
+                    "alpha": 0.25,
+                    "connectivity": 4
+                }
+            }
+        ],
+        "Sharpen then Gaussian": [
+            {
+                "name": "laplacian",
+                "params": {
+                    "alpha": 0.25,
+                    "connectivity": 4
+                }
+            },
+            {
+                "name": "gaussian",
+                "params": {
+                    "kernel_size": 3,
+                    "sigma": 1.0
+                }
+            }
+        ],
+        "Hybrid": [
+            {
+                "name": "median",
+                "params": {
+                    "kernel_size": 3
+                }
+            },
+            {
+                "name": "frequency_sharpen",
+                "params": {
+                    "filter_type": "gaussian_high",
+                    "cutoff": 50,
+                    "alpha": 0.5,
+                    "order": 2
+                }
+            }
+        ]
+    }
+}

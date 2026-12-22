@@ -1,0 +1,4 @@
+297a218 2026-12-20 Salah Jumah Implement image statistics, histogram analysis, pixel neighborhoods and adjacency validation
+728499f 2026-12-20 Salah Jumah Implement image I/O and four reproducible image degradation techniques
+ef8a52b 2026-12-20 Salah Jumah Add OSR document dataset with development and testing splits
+6ac5e5a 2026-12-16 Salah Jumah Initial project setup, folder structure and dependencies
